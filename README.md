@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Arome David Onoja 👋
 
-<!--
-**david-analytics/david-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Data Analyst** | Excel • SQL • Power BI  
+🏗️ Civil Engineer | FUT Minna  
+🌍 Based in Nigeria | Open to Remote & Global Opportunities  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tools & Skills
+- 📊 **Data Analysis:** Microsoft Excel, SQL, Power BI
+- 🤖 **AI & Annotation:** Data Labelling, ML Dataset Preparation
+- 🎬 **Media:** DaVinci Resolve, CapCut
+- 🗺️ **Engineering:** QGIS, Site Supervision, Technical Reporting
+
+---
+
+## 📂 Featured Projects
+| Project | Tools | Description |
+|---|---|---|
+| 🌍 Global Tech Jobs & Salary Analysis | Excel, SQL, Power BI | Analysed data job salaries, hiring trends & top-paying countries worldwide |
+| 🚗 Vehicle Inventory Analysis | SQL, Excel | Identified pricing trends & reduced excess stock |
+| 🛒 Retail Sales Dashboard | Excel, Power BI | Sales performance dashboard with KPI tracking |
+
+---
+
+## 📫 Contact Me
+- 📧 davidonoja1015@gmail.com
