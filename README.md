@@ -17,7 +17,7 @@
 ## 📂 Featured Projects
 | Project | Tools | Description |
 |---|---|---|
-| 🌍 Global Tech Jobs & Salary Analysis | Excel, SQL, Power BI | Analysed data job salaries, hiring trends & top-paying countries worldwide |
+| 🌍 Global Tech Jobs Analysis | Excel, SQL, Power BI | Analysed data job salaries, hiring trends & top-paying countries worldwide |
 | 🚗 Vehicle Inventory Analysis | SQL, Excel | Identified pricing trends & reduced excess stock |
 | 🛒 Retail Sales Dashboard | Excel, Power BI | Sales performance dashboard with KPI tracking |
 
